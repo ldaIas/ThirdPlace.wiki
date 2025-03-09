@@ -3,8 +3,6 @@
 ### [Ideas board](https://github.com/users/ldaIas/projects/4/views/1)
 ### [Planning board](https://github.com/users/ldaIas/projects/3/views/1)
 
-# Product Management
-
 # Feature Pipeline & Product Management
 
 ## Why Product Management Matters
