@@ -4,4 +4,4 @@ ThirdPlace faces a unique challenge in that all services are hosted by volunteer
 
 # User Profiles and Records
 
-When users create a new account, the service hosting the user will create a new user record in its local database. 
+When users create a new account, the service hosting the user will create a new user record in its local database. The server will also create a new database user with a random password and implement row-level security on user records. This database user will only be able to modify this specific user record. The server will then format the credentials along with the user record into a data blob, encrypt the the data, and give the user the encrypted data along with the private key. The public key is stored with user record in the database. The next time a user logs in, their client will decrypt the data with the user's private key and send that over a secured connection (https/wss) to the server. 
