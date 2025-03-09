@@ -17,6 +17,7 @@ We hope that the connections formed on ThirdPlace extend beyond the platform, en
 # Designs
 
 - [Server Architecture](https://github.com/ldaIas/ThirdPlace/wiki/Server-Architecture) design
+- [Icon](https://github.com/ldaIas/ThirdPlace/wiki/ThirdPlace-Icon-Design) design
 
 
 This page will be updated when new pages are posted. If you post a new page, please update this page if relevant!
