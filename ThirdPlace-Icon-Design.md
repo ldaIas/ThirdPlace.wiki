@@ -10,6 +10,7 @@ I prompted ChatGPT to come up with a base design. Here's what it came up with:
 
 
 ## Refinement
+![ThirdPlaceLogo](https://github.com/user-attachments/assets/00466650-e97b-49b2-a72d-e871cb8cf79d)
 
 We then refined the icon in GIMP and produced the first icon draft for ThirdPlace.
 
