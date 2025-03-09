@@ -39,7 +39,7 @@ These steps are also available from the repository root level under `contributin
 - Run `sh build.sh` to compile the elm file into a javascript file that gets ran in index.html
 - Run `sh serve.sh` to serve the webpage (simple python http server) from port 8000
 
-CODACY
+# CODACY
 
 - Codacy (<https://www.codacy.com/>) is a code quality tool. It is integrated in the GitHub repo to run analyses on PRs.
 - Codacy has extensions available on various IDEs, including vscode: <https://marketplace.visualstudio.com/items?itemName=codacy-app.codacy>.
