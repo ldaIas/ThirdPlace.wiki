@@ -39,7 +39,7 @@ To meet these requirements, the authentication system will function as follows:
    - Each instance implements row-level security in the database to prevent unauthorized changes.
    - The identity file includes a cryptographic checksum to detect tampering.
 
-4. **Preventing Identity Forgery:*
+4. **Preventing Identity Forgery:**
    - Each instance verifies that the user identity is valid by checking the signature against the stored public key.
    - Expired or revoked identities are rejected.
 
