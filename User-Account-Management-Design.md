@@ -47,6 +47,8 @@ To meet these requirements, the authentication system will function as follows:
 
 # Potential Challenges and Possible Approaches
 
+There are challenges with having user managed records, of course. Outlined here are a few considerations, along with intentionally vague resolutions. These will likely require further designs and enhancements.
+
 ##  Key Loss & Recovery
 
 If a user loses their private key, they will be unable to authenticate.
