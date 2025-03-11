@@ -37,7 +37,9 @@ To meet these requirements, the authentication system will function as follows:
 3. **Securing User Data:**
    - User data modifications can only occur through authenticated requests.
    - Each instance implements row-level security in the database to prevent unauthorized changes.
-   - The identity file includes a cryptographic checksum to detect tampering.
+   - The identity file includes a cryptographic signature to verify data integrity. This prevents tampering since modifying the data would require access to the original signing key.
+   - The data signature is created using the user’s private key upon account creation and is validated against the stored public key during login.
+   - If any part of the user profile data is altered outside of authorized channels, the signature verification will fail, preventing unauthorized modifications.
 
 4. **Preventing Identity Forgery:**
    - Each instance verifies that the user identity is valid by checking the signature against the stored public key.
