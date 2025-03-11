@@ -45,3 +45,44 @@ To meet these requirements, the authentication system will function as follows:
    - Each instance verifies that the user identity is valid by checking the signature against the stored public key.
    - Expired or revoked identities are rejected.
 
+# Potential Challenges and Possible Approaches
+
+##  Key Loss & Recovery
+
+If a user loses their private key, they will be unable to authenticate.
+
+### Potential Resolution
+
+A key recovery mechanism must be considered, possibly using multi-party recovery or a backup key stored securely.
+
+##   Replay Attacks & Session Hijacking
+
+If an authentication request is intercepted and replayed, an attacker might impersonate a user.
+
+### Potential Resolution
+
+Use one-time tokens or timestamps in authentication requests to mitigate this risk.
+
+##   Man-in-the-Middle (MITM) Attacks
+
+If an attacker intercepts user credentials or encrypted data, they could attempt to tamper with authentication.
+
+### Potential Resolution
+
+Enforce TLS for all communications and consider end-to-end encryption for sensitive data.
+
+##   Key Rotation & Compromise Handling
+
+If a user’s private key is compromised, they need a way to revoke it and issue a new one.
+
+### Potential Resolution
+
+Implement a key revocation mechanism that does not rely on a centralized authority.
+
+## User Experience & Complexity
+
+Expecting users to store and manage their encrypted identity file and private key may be a barrier.
+
+### Potential Resolution
+
+Providing a user-friendly way to manage credentials (e.g, QR codes?) could improve usability.
