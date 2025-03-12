@@ -88,3 +88,8 @@ Expecting users to store and manage their encrypted identity file and private ke
 ### Potential Resolution
 
 Providing a user-friendly way to manage credentials (e.g, QR codes?) could improve usability.
+
+# Real Solution
+
+Talking with ChatGPT, it mentioned [Decentralized Identifiers](https://www.w3.org/TR/did-1.0/) (DIDs). These should perfectly suite our needs.
+To implement the DID, I am thinking of using the [Hyperledger Indy](https://lf-hyperledger.atlassian.net/wiki/spaces/indy/overview) project. This should provide the decentralized ledger toolkit we need to create a ThirdPlace decentralized ledger.
