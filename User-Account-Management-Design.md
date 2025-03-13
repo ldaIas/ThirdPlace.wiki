@@ -93,3 +93,5 @@ Providing a user-friendly way to manage credentials (e.g, QR codes?) could impro
 
 Talking with ChatGPT, it mentioned [Decentralized Identifiers](https://www.w3.org/TR/did-1.0/) (DIDs). These should perfectly suite our needs.
 To implement the DID, I am thinking of using the [Hyperledger Indy](https://lf-hyperledger.atlassian.net/wiki/spaces/indy/overview) project. This should provide the decentralized ledger toolkit we need to create a ThirdPlace decentralized ledger.
+
+After further investigation, I think it would be easiest to implement Hyperledger Aries using [ACA-Py](https://github.com/openwallet-foundation/acapy). We will need to ship python but we were doing that anyway for the small client server. However this just starts an instance, which can be connected to via HTTP REST requests.
