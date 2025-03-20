@@ -11,3 +11,7 @@ This, of course, introduces a unique challenge in terms of serving the client we
 ## Proposed approach
 
 Back when Bitcoin was gaining notoriety, you probably heard the words "decentralization" and "blockchain" a lot. And you probably asked, or at least wondered, what the heck that actually means. And no matter who explained it to you, it didn't make any damn sense because you couldn't tell why it mattered or what problem was really being solved. I'm here to tell you: _this_. This is the exact type of use case that can leverage decentralized blockchains to store and verify data. In this case, the protocol is ["InterPlanetary File System."](https://ipfs.tech/)
+
+## Follow up challenge
+
+With this approach we can decentrally serve the client webpage. But now the client has to figure out what server it's going to reach out to.
