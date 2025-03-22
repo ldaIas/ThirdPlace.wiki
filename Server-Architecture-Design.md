@@ -91,7 +91,8 @@ Trust Model | Relies on a trusted server | Fully decentralized & self-sovereign
 <hr>
 <h2><strong>4. Implementation Roadmap</strong></h2>
 <h3><strong>Phase 1: Core P2P Chat</strong></h3>
-<p>✅ Implement WebRTC-based messaging (LibP2P)<br>
+<p>✅ Implement user did and private key issuance<br>
+✅ Implement WebRTC-based messaging (LibP2P)<br>
 ✅ Set up basic browser IPFS integration<br>
 ✅ Develop a simple UI in Elm</p>
 <h3><strong>Phase 2: Bootstrap Network</strong></h3>
