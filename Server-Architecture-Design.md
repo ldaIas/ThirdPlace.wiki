@@ -90,20 +90,29 @@ ThirdPlace is an open-source, decentralized social hangout platform designed to 
 ### **Phase 1: Core P2P Chat**
 
 ✅ Implement WebRTC-based messaging (LibP2P)
+
 ✅ Set up basic browser IPFS integration
+
 ✅ Develop a simple UI in Elm
+
 
 ### **Phase 2: Bootstrap Network**
 
 ⬜ Deploy first volunteer-run bootstrap peers
+
 ⬜ Enable relay services for NAT traversal
+
 ⬜ Implement content pinning for persistence
+
 
 ### **Phase 3: Stability & Feature Expansion**
 
 ⬜ Improve UI/UX for seamless onboarding
+
 ⬜ Add reputation-based content pinning
+
 ⬜ Explore decentralized moderation tools
+
 
 ---
 
