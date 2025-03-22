@@ -14,9 +14,7 @@ Because each service is independently operated, users who wish to move between T
 
 By distributing the responsibility of hosting, we create a resilient, community-driven network that thrives without dependence on centralized infrastructure. ThirdPlace is not just a platform—it is a shared effort to build better online spaces together.
 
-# Design
-
-# **ThirdPlace Design Document**
+# **Design**
 
 ## **1. Introduction**
 
