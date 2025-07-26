@@ -30,14 +30,29 @@
 
 **Sub-design needed**: OrbitDB database schemas, data synchronization strategy
 
-### Epic 1.3: Geographic System
+### Epic 1.3: Pinning Service Backend
+**Goal**: Ensure content persistence via decentralized pinning service
+**Deliverable**: Akash-hosted pinning service that keeps posts available
+
+**Tasks:**
+- [ ] Adapt existing relay node code for pinning service functionality
+- [ ] Integrate pinning service API (Pinata/Web3.Storage)
+- [ ] Implement secure environment variable handling for API keys
+- [ ] Create client-to-backend communication for pinning requests
+- [ ] Add post expiration logic (automatic unpinning after event dates)
+- [ ] Deploy and test pinning service on Akash Network
+- [ ] Document setup for community deployment
+
+**Sub-design needed**: Backend API specification, secret management strategy, deployment configuration
+
+### Epic 1.4: Geographic System
 **Goal**: Implement location-based post filtering
 **Deliverable**: Users only see posts from their geographic area
 
 **Tasks:**
 - [ ] Design geographic boundary system (city-level)
 - [ ] Implement user location verification (IP + optional manual)
-- [ ] Create geographic filtering for post discovery
+- [ ] Create geographic filtering for OrbitDB post queries
 - [ ] Add location privacy controls
 - [ ] Test boundary edge cases and accuracy
 
@@ -64,27 +79,28 @@
 **Deliverable**: Working activity creation and browsing
 
 **Tasks:**
-- [ ] Design activity post creation UI/flow
 - [ ] Implement post categorization system (drinks, coffee, hiking, etc.)
 - [ ] Add group size preference tags ("1-on-1", "2-3", etc.)
 - [ ] Create gender balance preference setting
-- [ ] Implement post expiration logic
+- [ ] Implement post expiration logic in OrbitDB
+- [ ] Add client-side pinning requests to backend service
 - [ ] Add post browsing and filtering interface
 - [ ] Create post detail view
 
-**Sub-design needed**: Activity categories, post creation UX flow, filtering system
+**Sub-design needed**: Activity categories, post creation UX flow, filtering system, pinning integration
 
 ### Epic 2.3: RSVP & Interest System
 **Goal**: Users can express interest and organize groups
 **Deliverable**: Working interest/RSVP flow with group formation
 
 **Tasks:**
-- [ ] Implement interest expression on posts
+- [ ] Implement interest expression on posts via OrbitDB updates
 - [ ] Create RSVP acceptance/decline for post authors
 - [ ] Add gender balancing logic for RSVPs
 - [ ] Implement automatic post closure when target group size reached
 - [ ] Create group formation notification system
 - [ ] Add RSVP status tracking and updates
+- [ ] Integrate RSVP changes with pinning service (unpin when expired)
 
 **Sub-design needed**: RSVP state machine, gender balancing algorithm, group formation UX
 
@@ -181,8 +197,9 @@
 ## Immediate Next Steps (Week 1-2)
 1. **Epic 1.1 Planning**: Set up IPFS node and test basic content operations
 2. **Epic 1.2 Planning**: Design OrbitDB schemas for posts and user data
-3. **Development Environment**: Set up development tools and repositories
-4. **Technology Validation**: Build simple IPFS + OrbitDB proof of concept
+3. **Epic 1.3 Planning**: Adapt relay node code for pinning service functionality
+4. **Development Environment**: Set up development tools and repositories
+5. **Technology Validation**: Build simple IPFS + OrbitDB + pinning proof of concept
 
 ## Success Criteria for MVP Launch
 - [ ] 10+ successful meetups organized through the app
