@@ -2,7 +2,7 @@
 
 ## Phase 1: Foundation & Core Infrastructure
 
-### Epic 1.1: IPFS Network Foundation
+### [Epic 1.1](https://github.com/ldaIas/ThirdPlace/issues/40): IPFS Network Foundation
 **Goal**: Establish IPFS-based data storage and networking
 **Deliverable**: Working IPFS node with content storage/retrieval
 
