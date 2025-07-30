@@ -20,4 +20,7 @@ These requirements serve as the foundation for designing a decentralized identit
 
 ### Authentication Approach
 
-To meet these requirements, the authentication system will adopt the KILT protocol. KILT is a parachain on the Polkadot network meant for identity management. Users will create a profile which will create a KILT account or use their existing KILT account.
+To meet these requirements, the authentication system will adopt the [KILT](https://www.kilt.io/) protocol. KILT is a parachain on the Polkadot network meant for identity management. Users will create a profile which will create a KILT account or use their existing KILT account.
+
+[KILT](https://www.kilt.io/) is a decentralized Identity management solution. It fits in nicely with the project's goals of being decentralized. Additionally, it allows users to carry the identity information with them into other platforms that may use the protocol.
+The paradigm is that, unlike centralized identity, our system has no idea who the user is, only that they are valid on the blockchain. We can validate their actions but we have no control over their data.
